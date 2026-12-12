@@ -1,5 +1,7 @@
 # Prefight - Deployment
 
+To learn more about the example project and how to dockerize it. Please follow the [FULLSTACK.md](./FULLSTACK.md)
+
 > Note: This version allow multiple instances of the app to be deployed on the same VM.
 
 ## Get started
