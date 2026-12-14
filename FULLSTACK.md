@@ -1,6 +1,8 @@
-# Fullstack Tutorial
+# Full-stack App Deployment Tutorial
 
 ## Docker
+
+To use `Docker` in your machine, you need to install a docker engine, for example, [Docker Desktop](https://www.docker.com/products/docker-desktop/).
 
 ### Docker vs. Virtual Machine
 
