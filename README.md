@@ -1,6 +1,9 @@
 # Prefight - Deployment
 
-To learn more about the example project and how to dockerize it. Please follow the [FULLSTACK.md](./FULLSTACK.md)
+This is a tutorial on how to deploy a `Web Full-Stack App Deployment` on a server for the `Software Engineering` course.
+You are expected to deploy your `term project` app on the server using `Docker` technology.
+
+To learn more about the `Todo` example project and how to dockerize it, please follow the [FULLSTACK.md](./FULLSTACK.md).
 
 > Note: This version allow multiple instances of the app to be deployed on the same VM.
 
