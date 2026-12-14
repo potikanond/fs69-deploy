@@ -7,6 +7,8 @@ To learn more about the `Todo` example project and how to dockerize it, please f
 
 > Note: This version allow multiple instances of the app to be deployed on the same VM.
 
+![Frontend network](images/frontend-network.png)
+
 ## Get started
 
 - Make `.env` from `.env.example` (Make necessary changes.)
